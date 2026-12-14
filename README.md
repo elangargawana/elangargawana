@@ -19,53 +19,6 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 👨‍💻 About Me
-
-I'm an IT and Web/Mobile Developer from Semarang who enjoys building web and mobile applications, REST APIs, and the databases behind them. I like working with a structured approach: understanding the problem first, then building something clean and maintainable.
-
-My journey into tech started a bit differently: I began as a video editor and designer, which is probably why I care so much about how an interface looks and feels. Today I work mostly with **Next.js** and **Laravel**, and I also build mobile apps with **Flutter**.
-
-```js
-const elang = {
-  name: "Elang Argawana",
-  role: "Frontend & Fullstack Developer",
-  location: "Semarang, Central Java 🇮🇩",
-  education: "D3 Informatics Engineering, Semarang State Polytechnic (GPA 3.82/4.00)",
-  currentlyWorking: "Freelance Fullstack Developer",
-  mainStack: ["Next.js", "React", "Laravel", "FastAPI", "Flutter"],
-  background: "Video editing & design ➜ web development 🎬 ➜ 💻",
-};
-```
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🔭 What I Do
-
-- 🌐 **Build web apps & dashboards** with Next.js, React, Vue and Tailwind CSS
-- ⚙️ **Develop REST APIs & databases** with Laravel, Node.js, FastAPI and MySQL
-- 📱 **Create mobile apps** with Flutter, connected to my own backend APIs
-- 🎨 **Turn Figma designs into code**, paying attention to layout, detail and animation
-- 🎙️ **Share what I learn** by speaking at campus tech events (Figma parallax effects, RESTful APIs with Express)
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🔄 How I Work
-
-```mermaid
-flowchart LR
-    A[💬 Understand<br/>the problem] --> B[🎨 Design<br/>UI / UX]
-    B --> C[💻 Build<br/>Frontend & API]
-    C --> D[🧪 Test &<br/>Refine]
-    D --> E[🚀 Deploy]
-    style A fill:#0F2027,stroke:#00D4FF,color:#fff
-    style B fill:#203A43,stroke:#00D4FF,color:#fff
-    style C fill:#2C5364,stroke:#00D4FF,color:#fff
-    style D fill:#203A43,stroke:#00D4FF,color:#fff
-    style E fill:#0F2027,stroke:#00D4FF,color:#fff
-```
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 ## 🛠️ Tech Stack
 
 ### 🌐 Frontend
