@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Elang Argawana - Frontend & Fullstack Developer" />
+<img src="./assets/header-kafka.svg" width="100%" alt="Elang Argawana - Frontend & Fullstack Developer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&height=40&lines=Hi+there!+%F0%9F%91%8B+Nice+to+meet+you;Web+%7C+Mobile+%7C+REST+API;Turning+ideas+into+clean+interfaces+%26+working+systems" alt="Typing SVG" />
