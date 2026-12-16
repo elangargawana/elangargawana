@@ -28,11 +28,7 @@
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elangargawana/elangargawana/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elangargawana/elangargawana/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/elangargawana/elangargawana/output/github-snake.svg" />
-</picture>
+<img src="./assets/kafka-banner.svg" width="100%" alt="Kafka - Honkai: Star Rail Animated Banner" />
 
 </div>
 
