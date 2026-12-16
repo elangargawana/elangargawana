@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-<img src="./assets/kafka.gif" width="600" alt="Kafka - Honkai: Star Rail" />
+<img src="./assets/kafka.gif" width="100%" alt="Kafka - Honkai: Star Rail" />
 
 <br/><br/>
 
