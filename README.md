@@ -19,8 +19,6 @@
 
 <img src="./assets/divider-kafka.svg" width="100%" alt="" />
 
-## 📊 GitHub Activity
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elangargawana&layout=compact&theme=tokyonight&hide_border=true&bg_color=140822&title_color=E879F9&text_color=F3E8FF" alt="Top Languages" />
