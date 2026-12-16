@@ -28,7 +28,7 @@
 
 <br/><br/>
 
-<img src="./assets/kafka-banner.svg" width="100%" alt="Kafka - Honkai: Star Rail Animated Banner" />
+<img src="./assets/kafka-dance-mappa-kafka.gif" width="600" alt="Kafka - Honkai: Star Rail" />
 
 </div>
 
