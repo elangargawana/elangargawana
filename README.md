@@ -25,6 +25,7 @@
 
 <br/><br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-elangargawana.my.id-C026D3?style=for-the-badge&logo=googlechrome&logoColor=F5D0FE&labelColor=1A0B2E)](https://elangargawana.my.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Elang_Argawana-7E22CE?style=for-the-badge&logo=linkedin&logoColor=F5D0FE&labelColor=1A0B2E)](https://www.linkedin.com/in/elang-argawana)
 [![Gmail](https://img.shields.io/badge/Email-elangargawana.15@gmail.com-A21CAF?style=for-the-badge&logo=gmail&logoColor=F5D0FE&labelColor=1A0B2E)](mailto:elangargawana.15@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@elngargwna-E11D48?style=for-the-badge&logo=instagram&logoColor=F5D0FE&labelColor=1A0B2E)](https://instagram.com/elngargwna)
