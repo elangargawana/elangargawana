@@ -3,15 +3,10 @@
 <img src="./assets/header-kafka.svg" width="100%" alt="Elang Argawana - Frontend & Fullstack Developer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=800&height=40&lines=Hi+there!+%F0%9F%91%8B+Nice+to+meet+you;Web+%7C+Mobile+%7C+REST+API;Turning+ideas+into+clean+interfaces+%26+working+systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=800&height=40&lines=Make+a+choice+that+you+know+you+won%27t+regret.;Reach+the+end+of+the+story+in+your+own+way.;Good+times+never+last...;Time+to+say+bye.+Boom." alt="Typing SVG" />
 </a>
 
 <br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elang_Argawana-7E22CE?style=for-the-badge&logo=linkedin&logoColor=F5D0FE&labelColor=1A0B2E)](https://www.linkedin.com/in/elang-argawana)
-[![Gmail](https://img.shields.io/badge/Email-elangargawana.15@gmail.com-A21CAF?style=for-the-badge&logo=gmail&logoColor=F5D0FE&labelColor=1A0B2E)](mailto:elangargawana.15@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-@elngargwna-E11D48?style=for-the-badge&logo=instagram&logoColor=F5D0FE&labelColor=1A0B2E)](https://instagram.com/elngargwna)
-![Location](https://img.shields.io/badge/📍_Semarang-Central_Java,_ID-9333EA?style=for-the-badge&labelColor=1A0B2E)
 
 <img src="./assets/tech-marquee-kafka.svg" width="100%" alt="" />
 
@@ -27,5 +22,12 @@
 <br/><br/>
 
 <img src="./assets/kafka.gif" width="600" alt="Kafka - Honkai: Star Rail" />
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elang_Argawana-7E22CE?style=for-the-badge&logo=linkedin&logoColor=F5D0FE&labelColor=1A0B2E)](https://www.linkedin.com/in/elang-argawana)
+[![Gmail](https://img.shields.io/badge/Email-elangargawana.15@gmail.com-A21CAF?style=for-the-badge&logo=gmail&logoColor=F5D0FE&labelColor=1A0B2E)](mailto:elangargawana.15@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@elngargwna-E11D48?style=for-the-badge&logo=instagram&logoColor=F5D0FE&labelColor=1A0B2E)](https://instagram.com/elngargwna)
+![Location](https://img.shields.io/badge/📍_Semarang-Central_Java,_ID-9333EA?style=for-the-badge&labelColor=1A0B2E)
 
 </div>
