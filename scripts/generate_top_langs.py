@@ -134,6 +134,9 @@ def render_svg(items: list[tuple[str, float]]) -> str:
       <stop offset="50%" stop-color="#FB7185" />
       <stop offset="100%" stop-color="#E879F9" />
     </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" />
+    </clipPath>
     <clipPath id="barClip">
       <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="4" />
     </clipPath>
@@ -142,8 +145,11 @@ def render_svg(items: list[tuple[str, float]]) -> str:
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" fill="#140822" stroke="#4C1D95" stroke-opacity="0.6" />
-  <rect x="0.5" y="0.5" width="{width - 1}" height="2.5" rx="1.25" fill="url(#accentGrad)" opacity="0.85" />
+  <g clip-path="url(#cardClip)">
+    <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" fill="#140822" />
+    <rect x="0.5" y="0.5" width="{width - 1}" height="2.5" fill="url(#accentGrad)" opacity="0.85" />
+  </g>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" fill="none" stroke="#4C1D95" stroke-opacity="0.7" />
 
   <text x="25" y="34" font-size="16" font-weight="700" fill="#E879F9">Most Used Languages</text>
 

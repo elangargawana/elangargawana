@@ -17,7 +17,7 @@
 <div align="center">
 
 <img height="180" src="./assets/top-langs-kafka.svg" alt="Top Languages" />
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=elangargawana&theme=tokyonight&hide_border=true&background=140822&ring=E879F9&fire=FB7185&currStreakNum=FDF4FF&sideNums=E879F9&currStreakLabel=FB7185&sideLabels=F5D0FE&dates=C084FC&stroke=4C1D95" alt="GitHub Streak" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=elangargawana&theme=tokyonight&hide_border=false&border=4C1D95&border_radius=6&background=140822&ring=E879F9&fire=FB7185&currStreakNum=FDF4FF&sideNums=E879F9&currStreakLabel=FB7185&sideLabels=F5D0FE&dates=C084FC&stroke=4C1D95" alt="GitHub Streak" />
 
 <br/><br/>
 
