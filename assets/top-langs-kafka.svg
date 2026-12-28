@@ -1,61 +1,49 @@
-<svg width="300" height="165" viewBox="0 0 300 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+<svg width="495" height="195" viewBox="0 0 495 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
   <defs>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#A855F7" />
-      <stop offset="50%" stop-color="#FB7185" />
-      <stop offset="100%" stop-color="#E879F9" />
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="299" height="164" rx="6" />
-    </clipPath>
     <clipPath id="barClip">
-      <rect x="25" y="54" width="250" height="8" rx="4" />
+      <rect x="32" y="64" width="431" height="10" rx="5" />
     </clipPath>
     <style>
       text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="0.5" y="0.5" width="299" height="164" fill="#140822" />
-    <rect x="0.5" y="0.5" width="299" height="2.5" fill="url(#accentGrad)" opacity="0.85" />
-  </g>
-  <rect x="0.5" y="0.5" width="299" height="164" rx="6" fill="none" stroke="#4C1D95" stroke-opacity="0.7" />
+  <rect x="0.5" y="0.5" width="494" height="194" rx="6" fill="#140822" stroke="#4C1D95" stroke-width="1" />
 
-  <text x="25" y="34" font-size="16" font-weight="700" fill="#E879F9">Most Used Languages</text>
+  <text x="32" y="42" font-size="18" font-weight="700" fill="#E879F9">Most Used Languages</text>
 
   <g clip-path="url(#barClip)">
-    <rect x="25" y="54" width="250" height="8" fill="#2E1065" />
-    <rect x="25.00" y="54" width="188.80" height="8" fill="#F1E05A" />
-    <rect x="213.80" y="54" width="27.37" height="8" fill="#A855F7" />
-    <rect x="241.17" y="54" width="13.41" height="8" fill="#818CF8" />
-    <rect x="254.58" y="54" width="9.30" height="8" fill="#22D3EE" />
-    <rect x="263.88" y="54" width="6.51" height="8" fill="#F43F5E" />
-    <rect x="270.39" y="54" width="4.61" height="8" fill="#3B82F6" />
+    <rect x="32" y="64" width="431" height="10" fill="#2E1065" />
+    <rect x="32.00" y="64" width="325.49" height="10" fill="#F1E05A" />
+    <rect x="357.49" y="64" width="47.19" height="10" fill="#A855F7" />
+    <rect x="404.69" y="64" width="23.10" height="10" fill="#818CF8" />
+    <rect x="427.79" y="64" width="16.03" height="10" fill="#22D3EE" />
+    <rect x="443.82" y="64" width="11.21" height="10" fill="#F43F5E" />
+    <rect x="455.03" y="64" width="7.97" height="10" fill="#3B82F6" />
   </g>
 
-  <g transform="translate(25, 88)">
-    <circle cx="5" cy="-4" r="4.5" fill="#F1E05A" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">JavaScript 75.52%</text>
+  <g transform="translate(32, 110)">
+    <circle cx="5" cy="-4.5" r="5" fill="#F1E05A" />
+    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">JavaScript 75.52%</text>
   </g>
-  <g transform="translate(25, 112)">
-    <circle cx="5" cy="-4" r="4.5" fill="#A855F7" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">CSS 10.95%</text>
+  <g transform="translate(32, 138)">
+    <circle cx="5" cy="-4.5" r="5" fill="#A855F7" />
+    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">CSS 10.95%</text>
   </g>
-  <g transform="translate(25, 136)">
-    <circle cx="5" cy="-4" r="4.5" fill="#818CF8" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">PHP 5.36%</text>
+  <g transform="translate(32, 166)">
+    <circle cx="5" cy="-4.5" r="5" fill="#818CF8" />
+    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">PHP 5.36%</text>
   </g>
-  <g transform="translate(155, 88)">
-    <circle cx="5" cy="-4" r="4.5" fill="#22D3EE" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Dart 3.72%</text>
+  <g transform="translate(264, 110)">
+    <circle cx="5" cy="-4.5" r="5" fill="#22D3EE" />
+    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">Dart 3.72%</text>
   </g>
-  <g transform="translate(155, 112)">
-    <circle cx="5" cy="-4" r="4.5" fill="#F43F5E" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Blade 2.60%</text>
+  <g transform="translate(264, 138)">
+    <circle cx="5" cy="-4.5" r="5" fill="#F43F5E" />
+    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">Blade 2.60%</text>
   </g>
-  <g transform="translate(155, 136)">
-    <circle cx="5" cy="-4" r="4.5" fill="#3B82F6" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">TypeScript 1.84%</text>
+  <g transform="translate(264, 166)">
+    <circle cx="5" cy="-4.5" r="5" fill="#3B82F6" />
+    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">TypeScript 1.84%</text>
   </g>
 </svg>

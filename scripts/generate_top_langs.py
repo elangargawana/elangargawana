@@ -88,12 +88,12 @@ def color_for(lang: str, idx: int) -> str:
 
 
 def render_svg(items: list[tuple[str, float]]) -> str:
-    width = 300
-    height = 165
-    bar_x = 25
-    bar_y = 54
-    bar_w = 250
-    bar_h = 8
+    width = 495
+    height = 195
+    bar_x = 32
+    bar_y = 64
+    bar_w = 431
+    bar_h = 10
 
     # Stacked progress bar segments
     segments = []
@@ -113,14 +113,14 @@ def render_svg(items: list[tuple[str, float]]) -> str:
     for i, (lang, pct) in enumerate(items):
         col = i // 3
         row = i % 3
-        lx = 25 + col * 130
-        ly = 88 + row * 24
+        lx = 32 + col * 232
+        ly = 110 + row * 28
         color = color_for(lang, i)
         label = html.escape(f"{lang} {pct:.2f}%")
         legend.append(
             f'  <g transform="translate({lx}, {ly})">\n'
-            f'    <circle cx="5" cy="-4" r="4.5" fill="{color}" />\n'
-            f'    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">{label}</text>\n'
+            f'    <circle cx="5" cy="-4.5" r="5" fill="{color}" />\n'
+            f'    <text x="17" y="0" font-size="13.5" font-weight="500" fill="#F3E8FF">{label}</text>\n'
             f'  </g>'
         )
 
@@ -129,29 +129,17 @@ def render_svg(items: list[tuple[str, float]]) -> str:
 
     return f"""<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
   <defs>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#A855F7" />
-      <stop offset="50%" stop-color="#FB7185" />
-      <stop offset="100%" stop-color="#E879F9" />
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" />
-    </clipPath>
     <clipPath id="barClip">
-      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="4" />
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" />
     </clipPath>
     <style>
       text {{ font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }}
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" fill="#140822" />
-    <rect x="0.5" y="0.5" width="{width - 1}" height="2.5" fill="url(#accentGrad)" opacity="0.85" />
-  </g>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" fill="none" stroke="#4C1D95" stroke-opacity="0.7" />
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" fill="#140822" stroke="#4C1D95" stroke-width="1" />
 
-  <text x="25" y="34" font-size="16" font-weight="700" fill="#E879F9">Most Used Languages</text>
+  <text x="32" y="42" font-size="18" font-weight="700" fill="#E879F9">Most Used Languages</text>
 
   <g clip-path="url(#barClip)">
     <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="#2E1065" />
@@ -165,14 +153,14 @@ def render_svg(items: list[tuple[str, float]]) -> str:
 
 def main() -> int:
     if "--seed" in sys.argv:
-        # Initial snapshot so README renders immediately before first workflow run
+        # Initial snapshot matching live API output
         items = [
-            ("JavaScript", 71.62),
-            ("CSS", 10.49),
-            ("Vue", 6.87),
-            ("PHP", 5.05),
-            ("Dart", 3.50),
-            ("TypeScript", 2.47),
+            ("JavaScript", 75.52),
+            ("CSS", 10.95),
+            ("PHP", 5.36),
+            ("Dart", 3.72),
+            ("Blade", 2.60),
+            ("TypeScript", 1.84),
         ]
     else:
         totals = fetch_language_totals(USERNAME)
