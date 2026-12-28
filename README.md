@@ -12,7 +12,7 @@
 
 </div>
 
-<img src="./assets/elio-divider.svg" width="100%" alt="" />
+<img src="./assets/elio-stroll.svg" width="100%" alt="" />
 
 <div align="center">
 
