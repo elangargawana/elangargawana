@@ -1,0 +1,55 @@
+<svg width="300" height="165" viewBox="0 0 300 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <defs>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="50%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#E879F9" />
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="25" y="54" width="250" height="8" rx="4" />
+    </clipPath>
+    <style>
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="299" height="164" rx="6" fill="#140822" stroke="#4C1D95" stroke-opacity="0.6" />
+  <rect x="0.5" y="0.5" width="299" height="2.5" rx="1.25" fill="url(#accentGrad)" opacity="0.85" />
+
+  <text x="25" y="34" font-size="16" font-weight="700" fill="#E879F9">Most Used Languages</text>
+
+  <g clip-path="url(#barClip)">
+    <rect x="25" y="54" width="250" height="8" fill="#2E1065" />
+    <rect x="25.00" y="54" width="179.05" height="8" fill="#F1E05A" />
+    <rect x="204.05" y="54" width="26.23" height="8" fill="#A855F7" />
+    <rect x="230.28" y="54" width="17.18" height="8" fill="#41B883" />
+    <rect x="247.45" y="54" width="12.62" height="8" fill="#818CF8" />
+    <rect x="260.07" y="54" width="8.75" height="8" fill="#22D3EE" />
+    <rect x="268.82" y="54" width="6.18" height="8" fill="#3B82F6" />
+  </g>
+
+  <g transform="translate(25, 88)">
+    <circle cx="5" cy="-4" r="4.5" fill="#F1E05A" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">JavaScript 71.62%</text>
+  </g>
+  <g transform="translate(25, 112)">
+    <circle cx="5" cy="-4" r="4.5" fill="#A855F7" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">CSS 10.49%</text>
+  </g>
+  <g transform="translate(25, 136)">
+    <circle cx="5" cy="-4" r="4.5" fill="#41B883" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Vue 6.87%</text>
+  </g>
+  <g transform="translate(155, 88)">
+    <circle cx="5" cy="-4" r="4.5" fill="#818CF8" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">PHP 5.05%</text>
+  </g>
+  <g transform="translate(155, 112)">
+    <circle cx="5" cy="-4" r="4.5" fill="#22D3EE" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Dart 3.50%</text>
+  </g>
+  <g transform="translate(155, 136)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3B82F6" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">TypeScript 2.47%</text>
+  </g>
+</svg>
