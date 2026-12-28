@@ -20,36 +20,36 @@
 
   <g clip-path="url(#barClip)">
     <rect x="25" y="54" width="250" height="8" fill="#2E1065" />
-    <rect x="25.00" y="54" width="179.05" height="8" fill="#F1E05A" />
-    <rect x="204.05" y="54" width="26.23" height="8" fill="#A855F7" />
-    <rect x="230.28" y="54" width="17.18" height="8" fill="#41B883" />
-    <rect x="247.45" y="54" width="12.62" height="8" fill="#818CF8" />
-    <rect x="260.07" y="54" width="8.75" height="8" fill="#22D3EE" />
-    <rect x="268.82" y="54" width="6.18" height="8" fill="#3B82F6" />
+    <rect x="25.00" y="54" width="188.80" height="8" fill="#F1E05A" />
+    <rect x="213.80" y="54" width="27.37" height="8" fill="#A855F7" />
+    <rect x="241.17" y="54" width="13.41" height="8" fill="#818CF8" />
+    <rect x="254.58" y="54" width="9.30" height="8" fill="#22D3EE" />
+    <rect x="263.88" y="54" width="6.51" height="8" fill="#F43F5E" />
+    <rect x="270.39" y="54" width="4.61" height="8" fill="#3B82F6" />
   </g>
 
   <g transform="translate(25, 88)">
     <circle cx="5" cy="-4" r="4.5" fill="#F1E05A" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">JavaScript 71.62%</text>
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">JavaScript 75.52%</text>
   </g>
   <g transform="translate(25, 112)">
     <circle cx="5" cy="-4" r="4.5" fill="#A855F7" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">CSS 10.49%</text>
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">CSS 10.95%</text>
   </g>
   <g transform="translate(25, 136)">
-    <circle cx="5" cy="-4" r="4.5" fill="#41B883" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Vue 6.87%</text>
+    <circle cx="5" cy="-4" r="4.5" fill="#818CF8" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">PHP 5.36%</text>
   </g>
   <g transform="translate(155, 88)">
-    <circle cx="5" cy="-4" r="4.5" fill="#818CF8" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">PHP 5.05%</text>
+    <circle cx="5" cy="-4" r="4.5" fill="#22D3EE" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Dart 3.72%</text>
   </g>
   <g transform="translate(155, 112)">
-    <circle cx="5" cy="-4" r="4.5" fill="#22D3EE" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Dart 3.50%</text>
+    <circle cx="5" cy="-4" r="4.5" fill="#F43F5E" />
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">Blade 2.60%</text>
   </g>
   <g transform="translate(155, 136)">
     <circle cx="5" cy="-4" r="4.5" fill="#3B82F6" />
-    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">TypeScript 2.47%</text>
+    <text x="15" y="0" font-size="11" font-weight="500" fill="#F3E8FF">TypeScript 1.84%</text>
   </g>
 </svg>
